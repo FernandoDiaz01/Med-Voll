@@ -1,0 +1,64 @@
+/* Contenedor principal */
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: linear-gradient(135deg, #0077B6 30%, #34A853 100%);
+  text-align: center;
+  padding: 20px;
+}
+
+/* Contenido */
+.content {
+  background: white;
+  padding: 40px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+  max-width: 500px;
+}
+
+/* Título */
+.title {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #0077B6;
+  margin-bottom: 15px;
+  font-family: "Inter", Arial, sans-serif;
+}
+
+/* Descripción */
+.description {
+  font-size: 1.1rem;
+  color: #555;
+  line-height: 1.6;
+  margin-bottom: 20px;
+  font-family: "Inter", Arial, sans-serif;
+}
+
+/* Botón */
+.button {
+  background-color: #0077B6;
+  color: white;
+  border: none;
+  padding: 14px 28px;
+  font-size: 1.1rem;
+  font-weight: bold;
+  cursor: pointer;
+  border-radius: 8px;
+  transition: background 0.3s ease, transform 0.2s ease;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  font-family: "Inter", Arial, sans-serif;
+  letter-spacing: 0.5px;
+}
+
+/* Efectos del botón */
+.button:hover {
+  background-color: #005A8D;
+  transform: scale(1.05);
+}
+
+.button:active {
+  background-color: #004A75;
+  transform: scale(0.98);
+}
